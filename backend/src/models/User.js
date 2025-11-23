@@ -12,16 +12,17 @@ const userSchema=new mongoose.Schema({
     },
     profileImage: {
         type:String,
-        default:""
+        default:"",
     },
-    clearkId:{
+    clerkId:{
         type:String,
         required:true,
         unique:true,
-    }
-},{timestamps:true}//createdat,updatedat
+    },
+},
+{timestamps:true}//createdat,updatedat
 );
 
-const User=mongoose.model("User",userSchema);
+const User = mongoose.model("User",userSchema);
 
-export default User
+export default User;

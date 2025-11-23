@@ -1,6 +1,6 @@
 import {Inngest} from "inngest";
 import { connectDB } from "./db.js";
-import User from "../models/user.model.js";
+import User from "../models/User.js";
 import { sync } from "framer-motion";
 import { del } from "framer-motion/client";
 
