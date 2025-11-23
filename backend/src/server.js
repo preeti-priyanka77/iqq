@@ -4,6 +4,7 @@ import { connectDB } from "./lib/db.js";
 import {ENV} from './lib/env.js';
 import cors from "cors";
 import { serve } from "inngest/express";
+import { inngest,functions} from './lib/inngest.js';
 
 const app = express();
 
